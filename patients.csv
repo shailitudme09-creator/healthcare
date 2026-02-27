@@ -1,0 +1,11 @@
+patient_id,name,age,diagnosis,date,gender,notes
+1,John,34,Diabetes,2023-01-01,Male,
+2,Alice,29,diabetes,01/02/2023,Female,followup
+3,Bob,,Hypertension,2023/03/01,Male,
+4,Emma,45,hypertension,2023-03-05,Female,
+4,Emma,45,hypertension,2023-03-05,Female,
+5,Liam,50,Heart Disease,2023-04-01,Male,urgent
+6,Olivia,38,heart disease,2023/04/02,Female,
+7,Noah,,Diabetes,2023-04-03,Male,
+8,Ava,41,DIABETES,2023-04-04,Female,
+9,William,60,Heart Disease,04/05/2023,Male,
